@@ -1,18 +1,18 @@
 {
-  "generated": "2026-11-30T02:06:22Z",
+  "generated": "2026-12-01T02:08:16Z",
   "scripts": {
     "detect-antivirus-definitions-outdated.ps1": {
       "path": "scripts/remediation/antivirus-definition-updates/detect-antivirus-definitions-outdated.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -20,18 +20,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -39,8 +39,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -49,15 +49,15 @@
     "remediate-antivirus-definitions.ps1": {
       "path": "scripts/remediation/antivirus-definition-updates/remediate-antivirus-definitions.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -65,18 +65,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -84,8 +84,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -94,15 +94,15 @@
     "detect-local-admin-drift.ps1": {
       "path": "scripts/remediation/local-admin-drift/detect-local-admin-drift.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -110,18 +110,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -129,8 +129,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -139,15 +139,15 @@
     "remediate-local-admin-drift.ps1": {
       "path": "scripts/remediation/local-admin-drift/remediate-local-admin-drift.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -155,18 +155,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -174,8 +174,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -184,15 +184,15 @@
     "detect-disk-cleanup-needed.ps1": {
       "path": "scripts/remediation/disk-cleanup/detect-disk-cleanup-needed.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -200,18 +200,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -219,8 +219,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -229,15 +229,15 @@
     "remediate-disk-cleanup.ps1": {
       "path": "scripts/remediation/disk-cleanup/remediate-disk-cleanup.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -245,18 +245,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -264,8 +264,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -274,15 +274,15 @@
     "detect-software-usage.ps1": {
       "path": "scripts/remediation/software-usage-metering/detect-software-usage.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -290,18 +290,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -309,8 +309,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -319,15 +319,15 @@
     "detect-reboot-pending.ps1": {
       "path": "scripts/remediation/reboot-pending/detect-reboot-pending.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -335,18 +335,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -354,8 +354,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -364,15 +364,15 @@
     "remediate-reboot-pending.ps1": {
       "path": "scripts/remediation/reboot-pending/remediate-reboot-pending.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -380,18 +380,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -399,8 +399,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -409,15 +409,15 @@
     "detect-onedrive-kfm-not-configured.ps1": {
       "path": "scripts/remediation/onedrive-kfm/detect-onedrive-kfm-not-configured.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -425,18 +425,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -444,8 +444,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -454,15 +454,15 @@
     "remediate-onedrive-kfm.ps1": {
       "path": "scripts/remediation/onedrive-kfm/remediate-onedrive-kfm.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -470,18 +470,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -489,8 +489,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -499,15 +499,15 @@
     "detect-winget-updates-available.ps1": {
       "path": "scripts/remediation/winget-app-updates/detect-winget-updates-available.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -515,18 +515,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -534,8 +534,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -544,15 +544,15 @@
     "remediate-winget-updates.ps1": {
       "path": "scripts/remediation/winget-app-updates/remediate-winget-updates.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -560,18 +560,18 @@
           "missing": []
         },
         "runbookReady": {
+          "guarded": false,
           "status": "pass",
-          "findings": [],
-          "guarded": false
+          "findings": []
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Intune remediation scripts are endpoint scripts, not Azure Automation runbooks.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -579,8 +579,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -589,15 +589,15 @@
     "add-devices-to-groups-from-csv.ps1": {
       "path": "scripts/devices/add-devices-to-groups-from-csv.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -605,29 +605,29 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 273
             },
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 705
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -635,8 +635,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -645,15 +645,15 @@
     "cleanup-autopilot-devices.ps1": {
       "path": "scripts/devices/cleanup-autopilot-devices.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -661,29 +661,29 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 185
             },
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 543
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -691,8 +691,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -703,15 +703,15 @@
     "cleanup-duplicate-device-records.ps1": {
       "path": "scripts/devices/cleanup-duplicate-device-records.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -719,24 +719,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 153
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -744,8 +744,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -754,15 +754,15 @@
     "create-app-based-groups.ps1": {
       "path": "scripts/devices/create-app-based-groups.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -770,24 +770,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 173
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -795,8 +795,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -805,15 +805,15 @@
     "fix-primary-user-assignment.ps1": {
       "path": "scripts/devices/fix-primary-user-assignment.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -821,24 +821,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 142
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -846,8 +846,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -856,15 +856,15 @@
     "get-devices-by-scopetag.ps1": {
       "path": "scripts/devices/get-devices-by-scopetag.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -872,24 +872,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 191
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -897,8 +897,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -909,15 +909,15 @@
     "get-outdated-ios-devices-report.ps1": {
       "path": "scripts/devices/get-outdated-ios-devices-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -925,24 +925,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 127
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -950,8 +950,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -960,15 +960,15 @@
     "get-stale-devices.ps1": {
       "path": "scripts/devices/get-stale-devices.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -976,24 +976,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 182
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1001,8 +1001,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -1013,15 +1013,15 @@
     "get-windows11-readiness-report.ps1": {
       "path": "scripts/devices/get-windows11-readiness-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1029,24 +1029,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 141
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1054,8 +1054,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1064,15 +1064,15 @@
     "rename-devices-from-csv.ps1": {
       "path": "scripts/devices/rename-devices-from-csv.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1080,24 +1080,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 154
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1105,8 +1105,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1115,15 +1115,15 @@
     "collect-device-diagnostics.ps1": {
       "path": "scripts/diagnostics/collect-device-diagnostics.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1131,25 +1131,25 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 162
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Script metadata declares LocalOnly execution.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -1157,8 +1157,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1167,15 +1167,15 @@
     "get-device-checkin-health.ps1": {
       "path": "scripts/diagnostics/get-device-checkin-health.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1183,24 +1183,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 146
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1208,8 +1208,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1218,15 +1218,15 @@
     "get-enrollment-failure-report.ps1": {
       "path": "scripts/diagnostics/get-enrollment-failure-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1234,24 +1234,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 145
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1259,8 +1259,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1269,15 +1269,15 @@
     "restart-devices.ps1": {
       "path": "scripts/operational/restart-devices.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1285,29 +1285,29 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 201
             },
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 524
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1315,8 +1315,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -1327,15 +1327,15 @@
     "sync-devices.ps1": {
       "path": "scripts/operational/sync-devices.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1343,24 +1343,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 207
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1368,8 +1368,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -1380,15 +1380,15 @@
     "wipe-devices.ps1": {
       "path": "scripts/operational/wipe-devices.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1396,29 +1396,29 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 212
             },
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 571
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1426,8 +1426,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -1438,15 +1438,15 @@
     "cleanup-orphaned-apps.ps1": {
       "path": "scripts/apps/cleanup-orphaned-apps.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1454,24 +1454,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 146
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1479,8 +1479,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1489,15 +1489,15 @@
     "get-app-assignment-conflicts.ps1": {
       "path": "scripts/apps/get-app-assignment-conflicts.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1505,24 +1505,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 134
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1530,8 +1530,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1540,15 +1540,15 @@
     "get-app-installation-status-report.ps1": {
       "path": "scripts/apps/get-app-installation-status-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1556,24 +1556,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 179
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1581,8 +1581,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -1593,15 +1593,15 @@
     "get-application-inventory-report.ps1": {
       "path": "scripts/apps/get-application-inventory-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1609,24 +1609,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 177
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1634,8 +1634,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -1646,15 +1646,15 @@
     "get-duplicate-applications.ps1": {
       "path": "scripts/apps/get-duplicate-applications.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1662,24 +1662,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 135
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1687,8 +1687,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -1699,15 +1699,15 @@
     "get-vpp-license-report.ps1": {
       "path": "scripts/apps/get-vpp-license-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1715,24 +1715,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 145
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1740,8 +1740,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1750,15 +1750,15 @@
     "backup-bitlocker-keys-to-keyvault.ps1": {
       "path": "scripts/security/backup-bitlocker-keys-to-keyvault.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1766,25 +1766,25 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 171
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Script metadata declares LocalOnly execution.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -1792,8 +1792,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1802,15 +1802,15 @@
     "get-compliance-policy-coverage.ps1": {
       "path": "scripts/security/get-compliance-policy-coverage.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1818,24 +1818,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 135
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1843,8 +1843,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1853,15 +1853,15 @@
     "get-defender-status-report.ps1": {
       "path": "scripts/security/get-defender-status-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1869,24 +1869,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 141
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1894,8 +1894,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1904,15 +1904,15 @@
     "get-firewall-and-asr-status.ps1": {
       "path": "scripts/security/get-firewall-and-asr-status.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1920,24 +1920,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 135
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1945,8 +1945,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -1955,15 +1955,15 @@
     "get-intune-role-assignments.ps1": {
       "path": "scripts/security/get-intune-role-assignments.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -1971,24 +1971,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 141
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -1996,8 +1996,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2006,15 +2006,15 @@
     "get-windows-laps-audit.ps1": {
       "path": "scripts/security/get-windows-laps-audit.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2022,24 +2022,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 139
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2047,8 +2047,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2057,15 +2057,15 @@
     "rotate-bitlocker-keys.ps1": {
       "path": "scripts/security/rotate-bitlocker-keys.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2073,29 +2073,29 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 168
             },
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 379
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2103,8 +2103,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -2115,15 +2115,15 @@
     "rotate-macos-laps-passwords.ps1": {
       "path": "scripts/security/rotate-macos-laps-passwords.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2131,29 +2131,29 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 187
             },
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 482
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2161,8 +2161,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -2173,15 +2173,15 @@
     "backup-intune-configuration.ps1": {
       "path": "scripts/configuration/backup-intune-configuration.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2189,25 +2189,25 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 147
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Script metadata declares LocalOnly execution.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -2215,8 +2215,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2225,15 +2225,15 @@
     "get-assignment-filter-audit.ps1": {
       "path": "scripts/configuration/get-assignment-filter-audit.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2241,24 +2241,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 136
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2266,8 +2266,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2276,15 +2276,15 @@
     "get-assignment-matrix-report.ps1": {
       "path": "scripts/configuration/get-assignment-matrix-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2292,24 +2292,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 148
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2317,8 +2317,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2327,15 +2327,15 @@
     "get-group-assignments.ps1": {
       "path": "scripts/configuration/get-group-assignments.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2343,24 +2343,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 160
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2368,8 +2368,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2378,15 +2378,15 @@
     "get-policy-drift-report.ps1": {
       "path": "scripts/configuration/get-policy-drift-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2394,25 +2394,25 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 142
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Script metadata declares LocalOnly execution.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -2420,8 +2420,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2430,15 +2430,15 @@
     "restore-intune-configuration.ps1": {
       "path": "scripts/configuration/restore-intune-configuration.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2446,25 +2446,25 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 153
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "skip",
           "eligible": false,
           "reason": "Script metadata declares LocalOnly execution.",
+          "status": "skip",
           "findings": []
         },
         "emailSafety": {
@@ -2472,8 +2472,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2482,15 +2482,15 @@
     "check-apple-token-validity.ps1": {
       "path": "scripts/monitoring/check-apple-token-validity.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2498,24 +2498,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 179
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2523,8 +2523,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -2535,15 +2535,15 @@
     "check-bitlocker-keys.ps1": {
       "path": "scripts/monitoring/check-bitlocker-keys.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2551,24 +2551,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 172
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2576,8 +2576,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -2588,15 +2588,15 @@
     "check-certificate-profile-expiry.ps1": {
       "path": "scripts/monitoring/check-certificate-profile-expiry.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2604,24 +2604,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 138
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2629,8 +2629,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2639,15 +2639,15 @@
     "check-connector-health.ps1": {
       "path": "scripts/monitoring/check-connector-health.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2655,24 +2655,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 138
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2680,8 +2680,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2690,15 +2690,15 @@
     "check-filevault-keys.ps1": {
       "path": "scripts/monitoring/check-filevault-keys.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2706,24 +2706,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 172
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2731,8 +2731,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -2743,15 +2743,15 @@
     "check-policy-changes.ps1": {
       "path": "scripts/monitoring/check-policy-changes.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2759,24 +2759,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 182
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2784,8 +2784,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -2796,15 +2796,15 @@
     "check-unassigned-policies.ps1": {
       "path": "scripts/monitoring/check-unassigned-policies.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2812,24 +2812,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 167
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2837,8 +2837,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -2849,15 +2849,15 @@
     "get-endpoint-analytics-report.ps1": {
       "path": "scripts/monitoring/get-endpoint-analytics-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2865,24 +2865,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 187
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2890,8 +2890,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2900,15 +2900,15 @@
     "get-intune-audit-logs.ps1": {
       "path": "scripts/monitoring/get-intune-audit-logs.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2916,24 +2916,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 177
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2941,8 +2941,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -2951,15 +2951,15 @@
     "get-windows-update-compliance-report.ps1": {
       "path": "scripts/monitoring/get-windows-update-compliance-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -2967,24 +2967,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 137
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -2992,8 +2992,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -3002,15 +3002,15 @@
     "app-deployment-failure-alert.ps1": {
       "path": "scripts/notification/app-deployment-failure-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3018,24 +3018,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 150
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3043,8 +3043,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -3053,15 +3053,15 @@
     "apple-token-expiration-alert.ps1": {
       "path": "scripts/notification/apple-token-expiration-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3069,24 +3069,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 143
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3094,8 +3094,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -3104,15 +3104,15 @@
     "device-compliance-drift-alert.ps1": {
       "path": "scripts/notification/device-compliance-drift-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3120,24 +3120,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 144
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3145,8 +3145,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -3155,15 +3155,15 @@
     "license-threshold-alert.ps1": {
       "path": "scripts/notification/license-threshold-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3171,24 +3171,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 173
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3196,8 +3196,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -3206,15 +3206,15 @@
     "maa-pending-requests-monitor.ps1": {
       "path": "scripts/notification/maa-pending-requests-monitor.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3222,24 +3222,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 206
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3247,8 +3247,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -3257,15 +3257,15 @@
     "new-device-enrollment-digest.ps1": {
       "path": "scripts/notification/new-device-enrollment-digest.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3273,24 +3273,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 168
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3298,8 +3298,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -3308,15 +3308,15 @@
     "stale-device-cleanup-alert.ps1": {
       "path": "scripts/notification/stale-device-cleanup-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3324,24 +3324,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 144
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3349,8 +3349,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -3359,15 +3359,15 @@
     "windows-update-failure-alert.ps1": {
       "path": "scripts/notification/windows-update-failure-alert.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3375,24 +3375,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 168
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3400,8 +3400,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -3410,15 +3410,15 @@
     "get-device-compliance-report.ps1": {
       "path": "scripts/compliance/get-device-compliance-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3426,24 +3426,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 157
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3451,8 +3451,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -3463,15 +3463,15 @@
     "get-maa-compliance-report.ps1": {
       "path": "scripts/compliance/get-maa-compliance-report.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3479,24 +3479,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 164
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3504,8 +3504,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": []
         }
       },
@@ -3514,15 +3514,15 @@
     "get-noncompliant-devices-with-reasons.ps1": {
       "path": "scripts/compliance/get-noncompliant-devices-with-reasons.ps1",
       "type": "PowerShell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "parse": {
           "status": "pass",
           "errors": []
         },
         "lint": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         },
         "metadata": {
@@ -3530,24 +3530,24 @@
           "missing": []
         },
         "runbookReady": {
-          "status": "pass",
           "note": "Interactive patterns present but the script has environment detection.",
+          "guarded": true,
+          "status": "pass",
           "findings": [
             {
-              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "match": "Read-Host",
+              "reason": "Read-Host is interactive; runbooks have no stdin.",
               "line": 165
             }
-          ],
-          "guarded": true
+          ]
         },
         "runbookLogging": {
           "status": "pass",
           "findings": []
         },
         "runbookContract": {
-          "status": "pass",
           "eligible": true,
+          "status": "pass",
           "findings": []
         },
         "emailSafety": {
@@ -3555,8 +3555,8 @@
           "findings": []
         },
         "moduleDeps": {
-          "status": "pass",
           "unknown": [],
+          "status": "pass",
           "modules": [
             "Az.Automation"
           ]
@@ -3567,11 +3567,11 @@
     "check-applecare-warranty-status.sh": {
       "path": "scripts/monitoring/check-applecare-warranty-status.sh",
       "type": "Shell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "shellcheck": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         }
       },
@@ -3580,11 +3580,11 @@
     "check-available-msupdate-updates.sh": {
       "path": "scripts/monitoring/check-available-msupdate-updates.sh",
       "type": "Shell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "shellcheck": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         }
       },
@@ -3593,11 +3593,11 @@
     "check-msupdate-status.sh": {
       "path": "scripts/monitoring/check-msupdate-status.sh",
       "type": "Shell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "shellcheck": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         }
       },
@@ -3606,11 +3606,11 @@
     "check-network-requirements.sh": {
       "path": "scripts/monitoring/check-network-requirements.sh",
       "type": "Shell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "shellcheck": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         }
       },
@@ -3619,11 +3619,11 @@
     "check-xprotect-status.sh": {
       "path": "scripts/monitoring/check-xprotect-status.sh",
       "type": "Shell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "shellcheck": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         }
       },
@@ -3632,11 +3632,11 @@
     "last-reboot.sh": {
       "path": "scripts/monitoring/last-reboot.sh",
       "type": "Shell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "shellcheck": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         }
       },
@@ -3645,11 +3645,11 @@
     "local-admins.sh": {
       "path": "scripts/monitoring/local-admins.sh",
       "type": "Shell",
-      "lastTested": "2026-11-30T02:06:22Z",
+      "lastTested": "2026-12-01T02:08:16Z",
       "tests": {
         "shellcheck": {
-          "status": "pass",
           "details": [],
+          "status": "pass",
           "issues": 0
         }
       },
