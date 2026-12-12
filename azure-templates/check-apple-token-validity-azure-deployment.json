@@ -63,51 +63,28 @@
   },
   "resources": [
     {
-      "condition": "[parameters('createAutomationAccount')]",
-      "type": "Microsoft.Automation/automationAccounts",
-      "identity": {
-        "type": "SystemAssigned"
-      },
-      "location": "[parameters('newAutomationAccountLocation')]",
-      "apiVersion": "2024-10-23",
       "name": "[parameters('automationAccountName')]",
       "properties": {
         "sku": {
           "name": "Basic"
         }
-      }
+      },
+      "type": "Microsoft.Automation/automationAccounts",
+      "location": "[parameters('newAutomationAccountLocation')]",
+      "identity": {
+        "type": "SystemAssigned"
+      },
+      "condition": "[parameters('createAutomationAccount')]",
+      "apiVersion": "2024-10-23"
     },
     {
-      "apiVersion": "2025-04-01",
       "name": "configureRunbook",
+      "type": "Microsoft.Resources/deployments",
+      "apiVersion": "2025-04-01",
       "dependsOn": [
         "[resourceId('Microsoft.Automation/automationAccounts', parameters('automationAccountName'))]"
       ],
       "properties": {
-        "mode": "Incremental",
-        "parameters": {
-          "automationAccountName": {
-            "value": "[parameters('automationAccountName')]"
-          },
-          "runbookName": {
-            "value": "[parameters('runbookName')]"
-          },
-          "graphAuthenticationModuleVersion": {
-            "value": "[parameters('graphAuthenticationModuleVersion')]"
-          },
-          "runbookDescription": {
-            "value": "[parameters('runbookDescription')]"
-          },
-          "accountLocation": {
-            "value": "[if(parameters('createAutomationAccount'), parameters('newAutomationAccountLocation'), reference(resourceId('Microsoft.Automation/automationAccounts', parameters('automationAccountName')), '2024-10-23', 'Full').location)]"
-          },
-          "createRuntimeEnvironment": {
-            "value": "[parameters('createRuntimeEnvironment')]"
-          },
-          "runtimeEnvironmentName": {
-            "value": "[parameters('runtimeEnvironmentName')]"
-          }
-        },
         "expressionEvaluationOptions": {
           "scope": "inner"
         },
@@ -142,62 +119,85 @@
           },
           "resources": [
             {
-              "condition": "[parameters('createRuntimeEnvironment')]",
-              "type": "Microsoft.Automation/automationAccounts/runtimeEnvironments",
-              "location": "[parameters('accountLocation')]",
-              "apiVersion": "2024-10-23",
               "name": "[format('{0}/{1}', parameters('automationAccountName'), parameters('runtimeEnvironmentName'))]",
               "properties": {
                 "description": "IntuneAutomation PowerShell 7.4 runtime",
                 "runtime": {
-                  "language": "PowerShell",
-                  "version": "7.4"
+                  "version": "7.4",
+                  "language": "PowerShell"
                 },
                 "defaultPackages": {
                   "Az": "12.3.0"
                 }
-              }
+              },
+              "type": "Microsoft.Automation/automationAccounts/runtimeEnvironments",
+              "location": "[parameters('accountLocation')]",
+              "condition": "[parameters('createRuntimeEnvironment')]",
+              "apiVersion": "2024-10-23"
             },
             {
-              "condition": "[parameters('createRuntimeEnvironment')]",
-              "type": "Microsoft.Automation/automationAccounts/runtimeEnvironments/packages",
+              "name": "[format('{0}/{1}/Microsoft.Graph.Authentication', parameters('automationAccountName'), parameters('runtimeEnvironmentName'))]",
               "dependsOn": [
                 "[resourceId('Microsoft.Automation/automationAccounts/runtimeEnvironments', parameters('automationAccountName'), parameters('runtimeEnvironmentName'))]"
               ],
-              "location": "[parameters('accountLocation')]",
-              "apiVersion": "2024-10-23",
-              "name": "[format('{0}/{1}/Microsoft.Graph.Authentication', parameters('automationAccountName'), parameters('runtimeEnvironmentName'))]",
               "properties": {
                 "contentLink": {
-                  "version": "[parameters('graphAuthenticationModuleVersion')]",
-                  "uri": "[variables('graphAuthenticationPackageUri')]"
+                  "uri": "[variables('graphAuthenticationPackageUri')]",
+                  "version": "[parameters('graphAuthenticationModuleVersion')]"
                 }
-              }
+              },
+              "type": "Microsoft.Automation/automationAccounts/runtimeEnvironments/packages",
+              "location": "[parameters('accountLocation')]",
+              "condition": "[parameters('createRuntimeEnvironment')]",
+              "apiVersion": "2024-10-23"
             },
             {
-              "location": "[parameters('accountLocation')]",
-              "type": "Microsoft.Automation/automationAccounts/runbooks",
               "dependsOn": [
                 "[resourceId('Microsoft.Automation/automationAccounts/runtimeEnvironments', parameters('automationAccountName'), parameters('runtimeEnvironmentName'))]",
                 "[resourceId('Microsoft.Automation/automationAccounts/runtimeEnvironments/packages', parameters('automationAccountName'), parameters('runtimeEnvironmentName'), 'Microsoft.Graph.Authentication')]"
               ],
-              "apiVersion": "2024-10-23",
-              "name": "[format('{0}/{1}', parameters('automationAccountName'), parameters('runbookName'))]",
               "properties": {
-                "logVerbose": false,
                 "description": "[parameters('runbookDescription')]",
-                "runtimeEnvironment": "[parameters('runtimeEnvironmentName')]",
                 "runbookType": "PowerShell",
+                "logVerbose": false,
+                "runtimeEnvironment": "[parameters('runtimeEnvironmentName')]",
                 "publishContentLink": {
                   "uri": "https://raw.githubusercontent.com/woznet/IntuneAutomation/main/scripts/monitoring/check-apple-token-validity.ps1"
                 },
                 "logProgress": false
-              }
+              },
+              "type": "Microsoft.Automation/automationAccounts/runbooks",
+              "location": "[parameters('accountLocation')]",
+              "name": "[format('{0}/{1}', parameters('automationAccountName'), parameters('runbookName'))]",
+              "apiVersion": "2024-10-23"
             }
           ]
+        },
+        "mode": "Incremental",
+        "parameters": {
+          "graphAuthenticationModuleVersion": {
+            "value": "[parameters('graphAuthenticationModuleVersion')]"
+          },
+          "accountLocation": {
+            "value": "[if(parameters('createAutomationAccount'), parameters('newAutomationAccountLocation'), reference(resourceId('Microsoft.Automation/automationAccounts', parameters('automationAccountName')), '2024-10-23', 'Full').location)]"
+          },
+          "runtimeEnvironmentName": {
+            "value": "[parameters('runtimeEnvironmentName')]"
+          },
+          "runbookDescription": {
+            "value": "[parameters('runbookDescription')]"
+          },
+          "automationAccountName": {
+            "value": "[parameters('automationAccountName')]"
+          },
+          "runbookName": {
+            "value": "[parameters('runbookName')]"
+          },
+          "createRuntimeEnvironment": {
+            "value": "[parameters('createRuntimeEnvironment')]"
+          }
         }
-      },
-      "type": "Microsoft.Resources/deployments"
+      }
     }
   ],
   "outputs": {
