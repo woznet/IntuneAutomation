@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T02:07:18Z",
+  "generated": "2026-12-13T02:07:37Z",
   "runtime": "PowerShell 7.4",
   "templates": {
     "cleanup-orphaned-apps": {
